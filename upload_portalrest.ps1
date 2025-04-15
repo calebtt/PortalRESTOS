@@ -1,0 +1,1 @@
+scp -r publish/ <user>@<your-server-ip>:/opt/operator_portal_api_server
