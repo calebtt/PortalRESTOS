@@ -1,1 +1,3 @@
-scp -r publish/ <user>@<your-server-ip>:/opt/operator_portal_api_server
+$VpsUser = "<user>"
+$VpsHost = "<your-server-ip>"
+scp -r publish/ "${VpsUser}@${VpsHost}:/opt/operator_portal_api_server"
