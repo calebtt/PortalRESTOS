@@ -31,3 +31,21 @@ ApiHelpersTest/appsettings.json
 /PortalRest.Test/obj
 publish.zip
 /publish
+
+# Visual Studio user settings and build junk
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pdb
+*.opendb
+*.VC.db
+*.VC.opendb
+*.ncb
+*.sdf
+*.opensdf
+*.aps
+*.ipch
+*.wsuo
